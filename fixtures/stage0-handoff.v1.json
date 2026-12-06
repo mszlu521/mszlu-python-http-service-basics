@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "producer": {
+    "course": "python-programming-foundations",
+    "artifact": "study-task-list",
+    "format": "json"
+  },
+  "consumer": {
+    "course": "python-http-service-basics",
+    "fixture": "fixtures/stage0-handoff.v1.json"
+  },
+  "taskContract": {
+    "id": "positive unique integer",
+    "titleMaxUnicodeCodePoints": 120,
+    "stateField": "done",
+    "stateType": "boolean"
+  },
+  "tasks": [
+    {"id": 1, "title": "复习 HTTP 状态码", "done": true},
+    {"id": 3, "title": "补一条回归测试", "done": false}
+  ]
+}
